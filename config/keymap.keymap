@@ -60,8 +60,8 @@
             bindings = <
 &kp TAB                &kp Q    &kp W    &kp E      &kp R     &kp T     &kp Y      &kp U      &kp I         &kp O       &kp P          &bspc_del
 &esc_ctrl LCTRL ESC    &kp A    &kp S    &kp D      &kp F     &kp G     &kp H      &kp J      &kp K         &kp L       &kp SEMICOLON  &kp ENTER
-&kp LSHFT              &kp Z    &kp X    &kp C      &kp V     &kp B     &mo NAV    &tog COLEMAK  &kp N         &kp M       &kp COMMA      &kp DOT    &kp SLASH  &kp RSHFT
-&mo FUN                &mo NUM  &kp LSHFT &kp LCTRL &kp LALT  &kp LGUI  &kp SPACE  &kp SPACE  &kp LEFT      &kp DOWN    &kp UP         &kp RIGHT
+&kp LSHFT              &kp Z    &kp X    &kp C      &kp V     &kp B     &none      &tog COLEMAK  &kp N         &kp M       &kp COMMA      &kp DOT    &kp SLASH  &kp RSHFT
+&mo FUN                &mo NUM  &kp LSHFT &kp LCTRL &kp LALT  &kp LGUI  &kp SPACE  &mo NAV    &kp LEFT      &kp DOWN    &kp UP         &kp RIGHT
             >;
         };
 
@@ -125,7 +125,7 @@
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
-        // Hold key 30 (left inner thumb): vim arrows on H J K L.
+        // Hold key 45 (right thumb, was a second Space): vim arrows on H J K L.
         // Row above: line start, PgDn, PgUp, line end. Row below: word left,
         // document end, document start, word right (macOS shortcuts).
         Nav {
